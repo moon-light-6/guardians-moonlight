@@ -101,4 +101,4 @@ python scripts/balance.py
 
 | 박건희 | 박현규 | 오승아(팀장) | 윤재빈 | 이서진 | 이승연 |
 | --- | --- | --- | --- | --- | --- |
-| [@Gunhee](https://github.com/byvt1234) | [@Hyeonkyu](https://github.com/Park-HyeonKyu2) | [@Seongah](https://github.com/OhSeungAh2) | [@jeabin](https://github.com/Jeabin90) | [@Seojin](https://github.com/leeseojin-dev) | [@Seungyeon](https://github.com/angela5825) |
+| [@Gunhee](https://github.com/byvt1234) | [@Hyeonkyu](https://github.com/Park-HyeonKyu2) | [@Seungah](https://github.com/Hifive416) | [@jeabin](https://github.com/Jeabin90) | [@Seojin](https://github.com/leeseojin-dev) | [@Seungyeon](https://github.com/angela5825) |
